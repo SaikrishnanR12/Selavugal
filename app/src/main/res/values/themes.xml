@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.Selavugal" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">#3A2FA8</item>
+        <item name="android:windowBackground">#EDE6D6</item>
+    </style>
+</resources>
